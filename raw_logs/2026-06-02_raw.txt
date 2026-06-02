@@ -1,0 +1,4 @@
+今天研究ERP與Dashboard的關係。
+發現ERP是資料來源。
+Dashboard是決策介面。
+未來想研究ERP如何串接API。
